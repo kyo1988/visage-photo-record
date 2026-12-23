@@ -32,10 +32,8 @@
           "Can these two Visage AI photos be compared? If so, what is different?",
           "Help me take my next Visage AI photo so I can compare it."
         ],
-        "brandColor": "#67558E",
-        "composerIcon": "./assets/icon.png",
-        "logo": "./assets/icon.png"
-      },
+        "brandColor": "#67558E"
+        
       "publication": {
         "countries": [
           "US"
