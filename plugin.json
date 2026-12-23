@@ -1,0 +1,47 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "visage-photo-record",
+  "version": "1.0.0",
+  "description": "Explain a photo record you share from the Visage AI iPhone app, say what can be compared, and plan the next comparable photo.",
+  "author": {
+    "name": "Kyoichiro Harada",
+    "url": "https://www.visageaiconsulting.com"
+  },
+  "homepage": "https://www.visageaiconsulting.com/app",
+  "keywords": [
+    "skincare",
+    "photo record",
+    "skin journey",
+    "beauty",
+    "iphone"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Visage AI Photo Record",
+        "shortDescription": "Understand your photo readings",
+        "longDescription": "Visage AI measures five things in a photo you take on your iPhone: texture, brightness, clarity, lip line and eye area. This plugin helps ChatGPT explain the record you choose to share from the app.\n\nWhat you can do\n- Ask what each value describes, in plain words\n- See how two or more photos differ, when the record says they can be compared\n- Find out why two photos cannot be compared\n- Plan your next photo so it is easier to compare\n\nWhat it does not do\n- It never sees your photo. You share only the values, as text or a JSON file.\n- It does not connect to your Visage AI account or read anything on its own.\n- It does not diagnose, estimate age, or say that skin improved or that a product worked.\n\nYou need a record from the free Visage AI: Skin Advisor app for iPhone. The values are cosmetic readings of one photo, not medical information.",
+        "developerName": "Kyoichiro Harada",
+        "category": "Lifestyle",
+        "capabilities": [],
+        "websiteURL": "https://www.visageaiconsulting.com/app",
+        "supportURL": "https://www.visageaiconsulting.com/en/contact",
+        "privacyPolicyURL": "https://www.visageaiconsulting.com/en/privacy",
+        "defaultPrompt": [
+          "Explain the Visage AI record I paste next. What can it not tell me?",
+          "Can these two Visage AI photos be compared? If so, what is different?",
+          "Help me take my next Visage AI photo so I can compare it."
+        ],
+        "brandColor": "#67558E",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      },
+      "publication": {
+        "countries": [
+          "US"
+        ],
+        "release_notes": "First version."
+      }
+    }
+  }
+}
